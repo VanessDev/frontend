@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-// URL de l'API (backend). Change-la si besoin.
+// URL de l'API (backend).
 const API_URL = "http://localhost:3000";
 
 function App() {
@@ -12,6 +12,7 @@ function App() {
   //va chercher la liste des questions sur le serveur API
   //quand la réponse arrive , il met à jour l'etat questions
   //pour afficher le qcm à l'ecran
+  //false: fin du chargement
   useEffect(() => {
     fetch(`${API_URL}/api/questions`)
       .then((r) => r.json())
@@ -50,7 +51,9 @@ function App() {
           <div className="choices">
             {q.choices.map((c, i) => (
               <button key={i} onClick={() => checkAnswer(q.id, i)}>
+
                 {c}
+                 {/* A l'interieur du bouton affiche les reponses */}
               </button>
             ))}
             {/* //Cette portion parcourt la liste des questions et crée automatiquement
