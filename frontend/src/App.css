@@ -1,0 +1,44 @@
+:root { color-scheme: light; }
+
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  margin: 24px;
+  background: #f9fafb;
+  color: #333;
+}
+
+.container { max-width: 800px; margin: 0 auto; }
+
+h1 {
+  text-align: center;
+  color: #007acc;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.question { margin-bottom: 12px; }
+
+.choices button {
+  margin: 6px 8px 0 0;
+  padding: 8px 12px;
+  border: 1px solid #007acc;
+  border-radius: 6px;
+  background: #f0f8ff;
+  cursor: pointer;
+}
+
+.choices button:hover { background: #007acc; color: #fff; }
+
+.msg {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #007acc;
+}
